@@ -3,7 +3,7 @@
     "name": "Simple Vali Calculator",
     "slug": "simple-vali-calculator",
     "icon": "./assets/images/icon.png",
-    "version": "1.0.9",
+    "version": "1.1.0",
     "orientation": "portrait",
     "userInterfaceStyle": "dark",
     "splash": {
@@ -13,7 +13,7 @@
     },
     "android": {
       "package": "com.irshadvali.valcalc",
-      "versionCode": 9,
+      "versionCode": 10,
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/adaptive-icon.png",
         "backgroundColor": "#003BCE"
